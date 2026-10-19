@@ -9,4 +9,4 @@
 Jednoduchá 2D závodní arkáda s pohledem shora, kde jde hlavně o rychlé reakce, projetí zatáček smykem a honbu za nejlepším časem na kolo.
 
 ## Obsah repozitáře
-* [01 - Ideový plán](01-ideovy-plan/README.md)
+[01 - Ideový plán](01%20–%20Ideový%20plán.md)
