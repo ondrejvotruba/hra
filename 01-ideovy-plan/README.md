@@ -6,7 +6,7 @@
 ---
 
 ## 2. O čem hra je (Marketingový úvod)
-Klasická retro závodní hra shora pro jednoho hráče. Žádné zbytečné cutscény ani složité nastavování – sedneš do auta, vybereš si trať a snažíš se projet zatáčky co nejčistším smykem. Cílem je překonat vlastní rekord na trati nebo porazit základní počítačem řízené soupeře, kteří ti nenechají nic zadarmo.
+Klasická retro závodní hra shora pro jednoho hráče. Žádné zbytečné cutscény ani složité nastavování. Sedneš do auta, vybereš si trať a snažíš se projet zatáčky co nejčistším smykem. Cílem je překonat vlastní rekord na trati.
 
 ---
 
@@ -28,16 +28,14 @@ Klasická retro závodní hra shora pro jednoho hráče. Žádné zbytečné cut
   * Členitá trať se šikanami.
 * **Herní módy:**
   * **Time Trial (časovka):** Jízda o samotě na nejrychlejší čas jednoho kola.
-  * **Jednoduchý závod:** Jízda proti 2–3 základním AI autům na 3 kola.
 
 ### Cíl hráče:
 * Naučit se ovládat auto a projíždět zatáčky v ideální stopě.
-* Vyhrát závod proti soupeřům a zajet co nejnižší čas v časovce.
-
+* Překonávat časy kamarádů a soupeřit o nejrychlejší kolo na trati.
 ---
 
 ## 4. Grafika a zvuky
-* **Grafika:** Jednoduchý 2D styl / pixel art. Přehledné sprajty aut a kontrastní barvy tratě, aby bylo na první pohled jasné, kde končí asfalt a začíná tráva. Pokud zbude čas, přidám stopy od pneumatik při smyku.
+* **Grafika:** Jednoduchý 2D styl / pixel art. Přehledné sprajty aut a kontrastní barvy tratě, aby bylo na první pohled jasné, kde končí asfalt a začíná tráva. Pokud zbyde čas, přidám stopy od pneumatik při smyku.
 * **Zvuky:** Základní 8-bit/retro zvuky – tůrování motoru, pískot pneumatik v driftu, zvuk nárazu do mantinelu a odpočet na startu.
 
 ---
