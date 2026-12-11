@@ -1,7 +1,7 @@
 # Ideový plán hry
 
 ## 1. Název projektu
-**Pixel Drift** (pracovní název: *Top-Down Racer*)
+**Pixel Drift** (název: *Top-Down Racer*)
 
 ---
 
